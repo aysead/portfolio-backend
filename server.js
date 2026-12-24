@@ -30,6 +30,7 @@ const PORT = process.env.PORT || 5000;
 // Route Definitons
 const notesRouter = require('./routes/notes');
 app.use('/api/notes', notesRouter);
+app.use('/api/chat', require('./routes/chat'));
 
 app.listen(PORT, () => {
     console.log(`Server http://localhost:${PORT} is starting..`);

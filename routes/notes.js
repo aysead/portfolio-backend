@@ -5,6 +5,9 @@ const Note = require('../models/Note');
 
 const fallbackNotes = require('../data/fallbackNotes');
 
+// Lets tests simulate a lost connection through a request header.
+const isTest = process.env.NODE_ENV === 'test';
+
 // 1. GET all notes 
 router.get('/', async (req, res) => {
 

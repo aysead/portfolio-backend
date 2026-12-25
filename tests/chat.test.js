@@ -32,7 +32,9 @@ describe('Chat API', () => {
 
     it('answers with retrieved context in the system prompt', async () => {
         const res = await ask('Nerede yaşıyor?');
-        expect(res.body).toEqual({ reply: 'Ankara' });
+        expect(res.body.reply).toBe('Ankara');
+        expect(res.body.sources).toHaveLength(3);
+        expect(res.body.sources[0]).not.toContain('#');
         const chat = calls.find((c) => c.url.endsWith('/chat/completions'));
         expect(chat.body.messages[0].role).toBe('system');
         expect(chat.body.messages[0].content).toContain('## ');

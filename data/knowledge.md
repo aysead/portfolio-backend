@@ -23,7 +23,10 @@ Lisans: Gazi Üniversitesi, Mühendislik Fakültesi, Bilgisayar Mühendisliği, 
 
 ## Proje listesi / All projects
 ASELSAN'daki işleri web, mobil ve backend geliştirmedir (ayrıntı için Deneyim bölümü).
-Kişisel projeler: LumiaApp (günlük motivasyon uygulaması), Maç Kaçta (maç programı uygulaması).
+Kişisel projeler: LumiaApp (günlük motivasyon uygulaması), Maç Kaçta (maç programı uygulaması), bu sitedeki yapay zekâ asistanı.
+
+## Proje: Portfolyo asistanı (bu site)
+Ziyaretçilerin Ayşe hakkında soru sorabildiği bir RAG sistemi: React arayüz, Express API, anlamsal (embedding) arama. Yalnızca bu bilgi dosyasına dayanarak cevap verir ve hangi bölümlerden yararlandığını gösterir.
 
 ## Proje: LumiaApp (kişisel)
 2025'ten beri. Günlük motivasyon sözleri sunan bir wellness mobil uygulaması tasarlayıp geliştirdi: React Native, Firebase, Figma tasarımları. Android'de çalışır.

@@ -38,7 +38,7 @@ router.post('/', async (req, res) => {
     if (limited(ip)) return res.status(429).json({ error: 'rate_limited' });
 
     try {
-        res.json({ reply: await rag.answer(messages) });
+        res.json(await rag.answer(messages));
     } catch (err) {
         console.error('Chat error:', err.message);
         res.status(502).json({ error: 'upstream' });

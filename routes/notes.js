@@ -4,6 +4,7 @@ const mongoose = require('mongoose');
 const Note = require('../models/Note'); 
 
 const fallbackNotes = require('../data/fallbackNotes');
+const isTest = process.env.NODE_ENV === 'test';
 
 // 1. GET all notes 
 router.get('/', async (req, res) => {

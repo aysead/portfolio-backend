@@ -5,13 +5,13 @@ Her "## Başlık" ayrı bir parça olarak aranır. <!-- --> içindeki notlar bot
 -->
 
 ## Genel / About
-Ayşe Asena Dağcı (Ayse A. Dagci), Ankara'da yaşayan bir Senior Software Developer / Full Stack Developer'dır.
+Ayşe Asena Dağcı (Ayse A. Dagci), Ankara'da yaşayan bir Kıdemli Yazılım Tasarım Mühendisi'dir (Senior Software Design Engineer).
 Savunma sanayii ve telekomünikasyon alanlarında 4 yıldan fazla profesyonel yazılım geliştirme deneyimi vardır.
 Güçlü olduğu alanlar: Python, Java, React ve TypeScript ile uçtan uca yazılım geliştirme; olay güdümlü mikroservisler ve gerçek zamanlı veri işleme; temiz ve modüler yazılım mimarisi.
 Yapay zekâ alanında (LLM, RAG, çok ajanlı sistemler, NLP, anomali tespiti, Edge AI) akademik araştırma ve uygulama deneyimi vardır.
 
 ## Deneyim / Experience
-ASELSAN, Software Developer, 2022 - devam ediyor.
+ASELSAN, 2022 - devam ediyor. Güncel unvanı: Kıdemli Yazılım Tasarım Mühendisi (Senior Software Design Engineer).
 Burada web, mobil ve backend projelerinde çalıştı:
 React ve TypeScript ile web yönetim panelleri; Kotlin, Jetpack Compose ve React Native ile mobil uygulamalar; Python ve Java ile olay güdümlü, gerçek zamanlı backend servisleri.
 Geliştirdiği mobil uygulamalardan birinin UI/UX tasarımı iF Design Award ödülü aldı.

@@ -1,6 +1,7 @@
 const express = require('express');
 const request = require('supertest');
-const { loadChunks } = require('../lib/rag');
+const fs = require('fs');
+const { loadChunks, fingerprint, INDEX_PATH } = require('../lib/rag');
 const chatRouter = require('../routes/chat');
 
 const app = express();
@@ -28,6 +29,12 @@ describe('Chat API', () => {
 
     it('drops comments and empty sections', () => {
         expect(loadChunks('<!--\n"## x" <!-- y -->\n-->\n## A\ntext\n## B\n<!-- todo -->\n')).toEqual(['## A\ntext']);
+    });
+
+    it('has an up-to-date saved index (run `npm run build:index` after editing knowledge.md)', () => {
+        const saved = JSON.parse(fs.readFileSync(INDEX_PATH, 'utf8'));
+        expect(saved.fingerprint).toBe(fingerprint(loadChunks()));
+        expect(saved.vectors).toHaveLength(loadChunks().length);
     });
 
     it('answers with retrieved context in the system prompt', async () => {

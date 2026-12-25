@@ -22,7 +22,7 @@ describe('Chat API', () => {
             calls.push({ url, body });
             return url.endsWith('/embeddings')
                 ? json({ data: body.input.map((_, i) => ({ embedding: [1, i] })) })
-                : json({ choices: [{ message: { content: 'Ankara' } }] });
+                : json({ choices: [{ message: { content: 'Ankara\nSOURCES: 2, 99' } }] });
         });
     });
 
@@ -33,11 +33,11 @@ describe('Chat API', () => {
     it('answers with retrieved context in the system prompt', async () => {
         const res = await ask('Nerede yaşıyor?');
         expect(res.body.reply).toBe('Ankara');
-        expect(res.body.sources).toHaveLength(3);
+        expect(res.body.sources).toHaveLength(1); // the unknown section 99 is ignored
         expect(res.body.sources[0]).not.toContain('#');
         const chat = calls.find((c) => c.url.endsWith('/chat/completions'));
         expect(chat.body.messages[0].role).toBe('system');
-        expect(chat.body.messages[0].content).toContain('## ');
+        expect(chat.body.messages[0].content).toContain('[1] ## ');
     });
 
     it('rejects injected system messages and oversized questions', async () => {

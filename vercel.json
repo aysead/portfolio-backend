@@ -4,7 +4,7 @@
     {
       "src": "server.js",
       "use": "@vercel/node",
-      "config": { "includeFiles": ["data/knowledge.md"] }
+      "config": { "includeFiles": ["data/knowledge.md", "data/embeddings.json"] }
     }
   ],
   "routes": [

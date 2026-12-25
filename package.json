@@ -6,7 +6,8 @@
   "scripts": {
     "test": "NODE_ENV=test jest --detectOpenHandles --forceExit",
     "start": "node server.js",
-    "dev": "nodemon server.js"
+    "dev": "nodemon server.js",
+    "build:index": "node scripts/build-index.js"
   },
   "keywords": [],
   "author": "",
